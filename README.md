@@ -90,14 +90,16 @@
 <!-- H2 sin borde inferior-->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h2 align="center"><b>Estadisticas</b></h2></summary>
+    <summary>
+      <h2 align="center"><b>Estadísticas</b></h2>
+    </summary>
   </ul>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BenjaCode&theme=blue-white" alt="Estadísticas de GitHub" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BenjaCode&theme=blue-white&show_icons=true" alt="Estadísticas de GitHub" />
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BenjaCode&theme=blue-white" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BenjaCode&theme=blue-white" alt="Lenguajes más utilizados" />
 </div>
 
 <!-- Divisor horizontal-->
